@@ -46,9 +46,9 @@ Poner algo sobre el mapa de memoria a modo de recuerdo...
 Colocar algunas funciones de manejo de memoria...
 
 
-<!--
+{/*
 3. [Valgrind Debugging	Utility](/pdfs/valgrind/Valgrind.pdf)
--->
+*/}
 
 
 ## 2. Sobre el valgrind

@@ -55,19 +55,40 @@ html[data-theme='dark'] .header--github-link:before {
 }
 
 /* add youtube icon in the navigation bar*/
+.navbar__youtube {
+  width: 32px;
+  height: 32px;
+  padding: 4px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .navbar__youtube:before {
   content: "";
-  display: flex;
+  display: block;
   height: 24px;
   width: 24px;
-  background: url("/img/youtube.svg") no-repeat 100% 100%;
-  background-size: cover;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cpath fill='%23FF3D00' d='M43.2,33.9c-0.4,2.1-2.1,3.7-4.2,4c-3.3,0.5-8.8,1.1-15,1.1c-6.1,0-11.6-0.6-15-1.1c-2.1-0.3-3.8-1.9-4.2-4C4.4,31.6,4,28.2,4,24c0-4.2,0.4-7.6,0.8-9.9c0.4-2.1,2.1-3.7,4.2-4C12.3,9.6,17.8,9,24,9c6.2,0,11.6,0.6,15,1.1c2.1,0.3,3.8,1.9,4.2,4c0.4,2.3,0.9,5.7,0.9,9.9C44,28.2,43.6,31.6,43.2,33.9z'/%3E%3Cpath fill='%23FFF' d='M20 31L20 17 32 24z'/%3E%3C/svg%3E") no-repeat center;
+  background-size: contain;
 }
 
 .navbar__youtube:hover {
   background: var(--ifm-color-emphasis-200);
-  mask: url("/img/youtube.svg") no-repeat 50% 50%;
-  mask-size: 80%;
+}
+
+/* Mantener buena legibilidad de gráficas con fondo claro en modo oscuro */
+[data-theme='dark'] article img {
+  background-color: #ffffff;
+  border-radius: 6px;
+  padding: 4px;
+}
+
+[data-theme='dark'] article img[src*="img.shields.io"] {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
 }
 
 /* resize youtube videos */

@@ -5,12 +5,12 @@ import Link from "@docusaurus/Link";
 
 const FeatureList = [
   {
-    title: 'Teoria',
+    title: 'Teoría',
     link: 'docs/teoria/intro-teoria',
     Svg: require('@site/static/img/closed_Book_Icon.svg').default,
     description: (
       <>
-        Información de la parte teórica del curso
+        Temario de 16 semanas, notas de clase, diapositivas, videos y lecturas del texto guía (OSTEP).
       </>
     ),
   },
@@ -20,7 +20,7 @@ const FeatureList = [
     Svg: require('@site/static/img/circle-icons-computer.svg').default,
     description: (
       <>
-        Información de la parte práctica del curso
+        Tutoriales de herramientas (Linux, GCC, Make, GDB, Valgrind), procesos, hilos y prácticas del curso.
       </>
     ),
   },

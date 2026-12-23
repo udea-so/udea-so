@@ -1,8 +1,4 @@
 // @ts-check
-// `@type` JSDoc annotations allow editor autocompletion and type checking
-// (when paired with `@ts-check`).
-// There are various equivalent ways to declare your Docusaurus config.
-// See: https://docusaurus.io/docs/api/docusaurus-config
 
 import { themes as prismThemes } from "prism-react-renderer";
 import remarkMath from "remark-math";
@@ -11,30 +7,33 @@ import rehypeKatex from "rehype-katex";
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: "Sistemas Operativos",
-  tagline: "Universidad de Antioquia",
+  tagline: "Ingeniería de Sistemas · Universidad de Antioquia",
   favicon: "img/Tux.svg",
 
-  // Set the production url of your site here
-  url: "https://udea-so.github.io/",
-  // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: "udea-so/",
+  url: "https://udea-so.github.io",
+  baseUrl: "/udea-so/",
 
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: "udea-so", // Usually your GitHub org/user name.
-  projectName: "udea-so", // Usually your repo name.
+  organizationName: "udea-so",
+  projectName: "udea-so",
   deploymentBranch: "gh-pages",
 
   onBrokenLinks: "throw",
-  onBrokenMarkdownLinks: "warn",
 
-  // Even if you don't use internationalization, you can use this field to set
-  // useful metadata like html lang. For example, if your site is Chinese, you
-  // may want to replace "en" with "zh-Hans".
   i18n: {
-    defaultLocale: "en",
-    locales: ["en"],
+    defaultLocale: "es",
+    locales: ["es"],
+  },
+
+  markdown: {
+    mermaid: true,
+    hooks: {
+      onBrokenMarkdownLinks: "warn",
+    },
+  },
+
+  future: {
+    v4: true,
+    faster: true,
   },
 
   presets: [
@@ -44,16 +43,11 @@ const config = {
       ({
         docs: {
           sidebarPath: "./sidebars.js",
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links
+          editUrl: "https://github.com/udea-so/udea-so/tree/main/",
           remarkPlugins: [remarkMath],
           rehypePlugins: [rehypeKatex],
         },
-        blog: {
-          showReadingTime: true,
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-        },
+        blog: false,
         theme: {
           customCss: "./src/css/custom.css",
         },
@@ -61,29 +55,40 @@ const config = {
     ],
   ],
 
+  themes: [
+    "@docusaurus/theme-mermaid",
+    [
+      "@easyops-cn/docusaurus-search-local",
+      {
+        hashed: true,
+        language: ["es"],
+        indexBlog: false,
+        highlightSearchTermsOnTargetPage: true,
+      },
+    ],
+  ],
+
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      // Replace with your project's social card
-      image: "img/docusaurus-social-card.jpg",
+      image: "img/Escudo-UdeA.svg",
       navbar: {
-        title: "Curso de Sistemas Operativos",
+        title: "Sistemas Operativos",
         logo: {
-          alt: "My Site Logo",
+          alt: "Logo del curso de Sistemas Operativos UdeA",
           src: "img/Tux.svg",
         },
         items: [
-          //{
-          //  type: "docSidebar",
-          //  sidebarId: "tutorialSidebar",
-          //  position: "left",
-          //  label: "Tutorial",
-          //},
           {
             type: "docSidebar",
             sidebarId: "teoriaSidebar",
             position: "left",
-            label: "Teoria",
+            label: "Teoría",
+          },
+          {
+            to: "/docs/teoria/temario",
+            label: "Temario",
+            position: "left",
           },
           {
             type: "docSidebar",
@@ -91,16 +96,15 @@ const config = {
             position: "left",
             label: "Laboratorio",
           },
-          { to: "/blog", label: "Blog", position: "left" },
           {
             href: "https://github.com/udea-so/udea-so",
             position: "right",
             className: "header--github-link",
-            "aria-label": "GitHub repository",
+            "aria-label": "Repositorio en GitHub",
           },
           {
             className: "navbar__youtube navbar__icon",
-            "aria-label": "YouTube channel",
+            "aria-label": "Canal de YouTube del curso",
             href: "https://www.youtube.com/channel/UCZuMEsHy5jdZtdtJtDWoACQ",
             position: "right",
           },
@@ -108,31 +112,106 @@ const config = {
       },
       footer: {
         style: "dark",
-        copyright: `Copyright © ${new Date().getFullYear()} Universidad de Antioquia. Built with Docusaurus.`,
+        links: [
+          {
+            title: "Curso",
+            items: [
+              {
+                label: "Teoría",
+                to: "/docs/teoria/intro-teoria",
+              },
+              {
+                label: "Temario (16 semanas)",
+                to: "/docs/teoria/temario",
+              },
+              {
+                label: "Laboratorio",
+                to: "/docs/laboratorio/intro-laboratorio",
+              },
+            ],
+          },
+          {
+            title: "Recursos",
+            items: [
+              {
+                label: "Texto guía OSTEP",
+                href: "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+              },
+              {
+                label: "Canal de YouTube del curso",
+                href: "https://www.youtube.com/channel/UCZuMEsHy5jdZtdtJtDWoACQ",
+              },
+              {
+                label: "Repositorio de apuntes y código",
+                href: "https://github.com/udea-so/apuntes_2026-2_SO-virtual",
+              },
+            ],
+          },
+          {
+            title: "Comunidad",
+            items: [
+              {
+                label: "GitHub udea-so/udea-so",
+                href: "https://github.com/udea-so/udea-so",
+              },
+              {
+                label: "Organización udea-so",
+                href: "https://github.com/udea-so",
+              },
+            ],
+          },
+        ],
+        copyright: `Copyright © ${new Date().getFullYear()} Sistemas Operativos · Ingeniería de Sistemas, Universidad de Antioquia. Construido con Docusaurus.`,
       },
       prism: {
         theme: prismThemes.github,
         darkTheme: prismThemes.dracula,
+        additionalLanguages: ["c", "bash", "makefile", "python", "diff", "nasm"],
       },
     }),
+
   stylesheets: [
     {
-      href: "https://cdn.jsdelivr.net/npm/katex@0.13.24/dist/katex.min.css",
+      href: "https://cdn.jsdelivr.net/npm/katex@0.16.47/dist/katex.min.css",
       type: "text/css",
       integrity:
-        "sha384-odtC+0UGzzFL/6PNoE8rX/SPcQDXBJ+uRepguP4QkPCm2LBxH3FA3y+fKSiJ+AmM",
+        "sha384-nH0MfJ44wi1dd7w6jinlyBgljjS8EJAh2JBoRad8a3VDw2K69vfaaqm4WnR+gXtA",
       crossorigin: "anonymous",
     },
   ],
+
   plugins: [
     [
       "@docusaurus/plugin-ideal-image",
       {
         quality: 70,
-        max: 1030, // max resized image's size.
-        min: 640, // min resized image's size. if original is lower, use that size.
-        steps: 2, // the max number of images generated between min and max (inclusive)
+        max: 1030,
+        min: 640,
+        steps: 2,
         disableInDev: false,
+      },
+    ],
+    [
+      "@docusaurus/plugin-client-redirects",
+      {
+        redirects: [
+          {
+            from: "/docs/teoria/content/modulo1",
+            to: "/docs/teoria/content/modulo-1-cpu",
+          },
+          {
+            from: "/docs/teoria/content/modulo2",
+            to: "/docs/teoria/content/modulo-2-memoria",
+          },
+          {
+            from: "/docs/teoria/content/modulo3",
+            to: "/docs/teoria/content/modulo-3-concurrencia",
+          },
+          {
+            from: "/docs/teoria/content/modulo4",
+            to: "/docs/teoria/content/modulo-4-persistencia",
+          },
+        ],
       },
     ],
   ],

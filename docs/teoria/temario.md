@@ -1,214 +1,76 @@
 ---
 sidebar_position: 2
+sidebar_label: Temario (16 semanas)
+description: Cronograma temático de referencia del curso de Sistemas Operativos (16 semanas, 2 sesiones de teoría y 1 de laboratorio por semana).
 ---
 
+# Temario y cronograma de referencia
 
-# Calendario resumido
+El curso de **Sistemas Operativos** está organizado en **16 semanas**, con **2 sesiones de teoría** (2 horas cada una) y **1 sesión de laboratorio** (2 horas) por semana.
 
-La siguiente tabla muestra el contenido resumido del curso:
+:::info[Organización atemporal]
+Este temario presenta la ruta temática de referencia independiente del calendario de cada semestre. Las fechas concretas de sesiones, evaluaciones parciales y entregas de laboratorio se comunican exclusivamente a través de la plataforma oficial del curso (Moodle / Ude@).
+:::
 
-<table><thead>
+Los enlaces a los manuscritos anotados (`PDF`) y al código de ejemplos/simuladores apuntan al repositorio complementario [`udea-so/apuntes_2026-2_SO-virtual`](https://github.com/udea-so/apuntes_2026-2_SO-virtual).
 
-  <tr>
-    <th>Semana</th>
-    <th>Clase</th>
-    <th>Tema</th>
-    <th>Diapositivas</th>
-    <th>Texto guia</th>
-    <th>Videos</th>
-  </tr></thead>
-<tbody>
-  <tr>
-    <td rowspan="2">1</td>
-    <td>1</td>
-    <td>Introducción al curso </td>
-    <td>[[00]](https://docs.google.com/presentation/d/1kLoy5we2knl6xbim4TNmQRf9-VvWtJ15lIVC-udkh_Y/edit?usp=sharing)</td>
-    <td>[[1]](https://pages.cs.wisc.edu/~remzi/OSTEP/dialogue-threeeasy.pdf)</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>Introducción a los Sistemas Operativos </td>
-    <td>[01]</td>
-    <td>[[2]](https://pages.cs.wisc.edu/~remzi/OSTEP/intro.pdf)</td>
-    <td></td>
-  </tr>
+---
 
-  <tr>
-    <td rowspan="2">2</td>
-    <td>3</td>
-    <td>Virtualización de recursos <br/> Procesos </td>
-    <td>[02]</td>
-    <td>[[3]](https://pages.cs.wisc.edu/~remzi/OSTEP/dialogue-virtualization.pdf) [[4]](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf)</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>4</td>
-    <td>Mecanismos: Ejecución directa Limitada </td>
-    <td>[03]</td>
-    <td>[[6]](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf)</td>
-    <td></td>
-  </tr>
+## Módulo 1 — Virtualización de CPU (Semanas 1–4)
 
-  <tr>
-    <td rowspan="2">3</td>
-    <td>5</td>
-    <td> Planificación de Procesos <br/> Algoritmos de Planificación </td>
-    <td>[04]</td>
-    <td>[[7]](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf)</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>6</td>
-    <td>Planificación multinivel </td>
-    <td>[05]</td>
-    <td>[[8]](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf) [[11]](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-dialogue.pdf)</td>
-    <td></td>
-  </tr>
+| Semana | Tema | Notas de clase | Diapositivas y manuscrito | Texto guía (OSTEP) | Videos | Práctica / Simulador |
+| :---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1** | Introducción al curso | [Sobre la teoría](./intro-teoria.md) | [Slides 00](https://docs.google.com/presentation/d/1kLoy5we2knl6xbim4TNmQRf9-VvWtJ15lIVC-udkh_Y/edit?usp=sharing) | [Cap. 1](https://pages.cs.wisc.edu/~remzi/OSTEP/dialogue-threeeasy.pdf) | [Lista 1](https://www.youtube.com/playlist?list=PLlTZ99qnw3zKBiKz7pZ_ErH3AR3rpaaKT) | — |
+| **1** | Introducción a los Sistemas Operativos | [Introducción a los SO](./content/modulo-1-cpu/01-introduccion-so.md) | [Slides 01](https://docs.google.com/presentation/d/1IV6ztPZJ9aXnPsRz8WEXBekOROn-HkjQfxCGe5hT6IU/edit#slide=id.p) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_02/SO_apuntes_clase2_annotated.pdf) | [Cap. 2](https://pages.cs.wisc.edu/~remzi/OSTEP/intro.pdf) | [Lista 2](https://www.youtube.com/playlist?list=PLlTZ99qnw3zJRn69WubeN6zhBNlVHlVzx) | [Código intro](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_02/apuntes/code) |
+| **2** | Procesos | [Procesos](./content/modulo-1-cpu/02-procesos.md) | [Slides 02](https://docs.google.com/presentation/d/1oBfm0YRBtAb2uA35_tqKNgxe0paanBROlxZdNb_Sn7E/edit#slide=id.g30f4af64ab_1_24) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_03/SO_apuntes_clase3_annotated.pdf) | [Cap. 3](https://pages.cs.wisc.edu/~remzi/OSTEP/dialogue-virtualization.pdf) · [Cap. 4](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-intro.pdf) · [Cap. 5](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-api.pdf) | [Lista 3](https://www.youtube.com/playlist?list=PLlTZ99qnw3zK0T4115PylykVzQGlmu7tT) | [`process-run.py`](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_03/simulacion) |
+| **2** | Ejecución Directa Limitada (LDE) | [Ejecución Directa Limitada](./content/modulo-1-cpu/03-ejecucion-directa-limitada.md) | [Slides 03](https://docs.google.com/presentation/d/1bvkjG8gSf6a__g3VydIy0tHeDFyOXzw68CRit1vk3b8/edit#slide=id.g30f4af64ab_1_24) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_04/SO_apuntes_clase4_annotated.pdf) | [Cap. 6](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-mechanisms.pdf) | [Lista 4](https://www.youtube.com/playlist?list=PLlTZ99qnw3zJI_gchXlzOenG6uBDqa0Je) | — |
+| **3** | Políticas de planificación (FCFS, SJF, STCF, RR) | [Planificación de CPU](./content/modulo-1-cpu/04-planificacion-cpu.md) | [Slides 04](https://docs.google.com/presentation/d/1uL11eSn2rEc9Y5yZvz6dIBQHeGpuxdcsS61d9YKQCuY/edit#slide=id.p) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_05/SO_apuntes_clase5_annotated.pdf) | [Cap. 7](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched.pdf) | [Lista 5](https://www.youtube.com/playlist?list=PLlTZ99qnw3zIU86Ev83CTucnZId9LpQLi) | [`scheduler.py`](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_05/simulador) |
+| **3** | Planificación multinivel (MLFQ) | [Planificador MLFQ](./content/modulo-1-cpu/05-mlfq.md) | [Slides 05](https://docs.google.com/presentation/d/1xJOgDViMgrKHM_Di7lBo1DtukPzWh9CAAWxpbm-iAQk/edit#slide=id.p) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_06/SO_apuntes_clase6_annotated.pdf) | [Cap. 8](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-sched-mlfq.pdf) · [Cap. 11](https://pages.cs.wisc.edu/~remzi/OSTEP/cpu-dialogue.pdf) | [Lista 6](https://www.youtube.com/playlist?list=PLlTZ99qnw3zKMsdok4wLn_e-zj8PPU-fp) | [`mlfq.py`](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_06/simulador) |
+| **4** | Taller integrador de planificación y cierre del módulo | [Taller de planificación](./content/modulo-1-cpu/06-taller-planificacion.md) | — | Caps. 7 y 8 | — | [Taller Módulo 1](./content/modulo-1-cpu/06-taller-planificacion.md) |
 
-  <tr>
-    <td rowspan="2">4</td>
-    <td>5</td>
-    <td> Virtualización de Memoria <br/> Traducción de direcciones </td>
-    <td>[06]</td>
-    <td>[[12]](https://pages.cs.wisc.edu/~remzi/OSTEP/dialogue-vm.pdf) [[13]](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf)</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>6</td>
-    <td> *Segmentación* <br/> Paginación </td>
-    <td>[07] [08]</td>
-    <td>[[16]](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-segmentation.pdf) [[18]](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf)</td>
-    <td></td>
-  </tr>
+---
 
-  <tr>
-    <td rowspan="2">5</td>
-    <td>7</td>
-    <td> Acelerando la traducción de direcciones: TLB </td>
-    <td>[09]</td>
-    <td>[[19]](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf)</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>8</td>
-    <td> Reduciendo el tamaño de las tablas </td>
-    <td>[10]</td>
-    <td>[[20]](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-smalltables.pdf)</td>
-    <td></td>
-  </tr>
+## Módulo 2 — Virtualización de Memoria (Semanas 5–8)
 
-  <tr>
-    <td rowspan="2">6</td>
-    <td>9</td>
-    <td> Más allá de la memoria física: mecanismos </td>
-    <td>[11]</td>
-    <td>[[21]](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf)</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>10</td>
-    <td> Más allá de la memoria física: políticas </td>
-    <td></td>
-    <td>[[22]](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf) [[24]](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-dialogue.pdf)</td>
-    <td></td>
-  </tr>
+| Semana | Tema | Notas de clase | Diapositivas y manuscrito | Texto guía (OSTEP) | Videos | Práctica / Simulador |
+| :---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| **5** | Memoria virtual y espacio de direcciones | [Espacio de direcciones](./content/modulo-2-memoria/01-memoria-virtual-espacio-direcciones.md) | [Slides 06](https://docs.google.com/presentation/d/1uhDHNZR-u_hju__2FHazJELPvLidWcbjMUGVV9HM1_8/edit#slide=id.p) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_07/SO_apuntes_clase7_annotated.pdf) | [Cap. 12](https://pages.cs.wisc.edu/~remzi/OSTEP/dialogue-vm.pdf) · [Cap. 13](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-intro.pdf) | [Lista 7](https://www.youtube.com/playlist?list=PLlTZ99qnw3zI156DnFfGHG8ye4dWE1UyJ) | [Lab `address_spaces`](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_07/apuntes/address_spaces/lab) |
+| **5** | Traducción de direcciones (Base & Bound) | [Base & Bound](./content/modulo-2-memoria/02-traduccion-base-bound.md) | [Slides 06](https://docs.google.com/presentation/d/1uhDHNZR-u_hju__2FHazJELPvLidWcbjMUGVV9HM1_8/edit#slide=id.p) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_08/SO_apuntes_clase8_annotated.pdf) | [Cap. 15](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-mechanism.pdf) | [Lista 7](https://www.youtube.com/playlist?list=PLlTZ99qnw3zI156DnFfGHG8ye4dWE1UyJ) | [`relocation.py`](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_08/simulador) |
+| **6** | Segmentación | [Segmentación](./content/modulo-2-memoria/03-segmentacion.md) | [Slides 07](https://docs.google.com/presentation/d/16HWUm0kzzZTWwk79vyB0QK-r_gaphZ9f0F6zr3kQ4uU/edit#slide=id.p) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_09/SO_apuntes_clase9_annotated.pdf) | [Cap. 16](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-segmentation.pdf) | [Lista 8](https://www.youtube.com/playlist?list=PLlTZ99qnw3zI8upvQZoUc4vuQcT5cVd0I) | [`segmentation.py`](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_09/simulador) |
+| **6** | Paginación (introducción) | [Paginación](./content/modulo-2-memoria/04-paginacion.md) | [Slides 08](https://docs.google.com/presentation/d/1AgfPiaS3_0zWWmsKwIhTYIfkx1cGprNlmjM3qre38vA/edit#slide=id.p) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_10/SO_apuntes_clase10_annotated.pdf) | [Cap. 18](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-paging.pdf) | [Lista 8](https://www.youtube.com/playlist?list=PLlTZ99qnw3zI8upvQZoUc4vuQcT5cVd0I) | [`paging-linear-translate.py`](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_10/simulador) |
+| **7** | Acelerando la traducción: TLB | [TLB](./content/modulo-2-memoria/05-tlb.md) | [Slides 09](https://docs.google.com/presentation/d/1mz9gO35sxazxodTrpplOFdi2vmJ-FalTzfDyMeNdn1Y/edit#slide=id.p) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_11/SO_apuntes_clase11_annotated.pdf) | [Cap. 19](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-tlbs.pdf) | [Lista 9](https://www.youtube.com/playlist?list=PLlTZ99qnw3zI2XxQqse_JM0NY2VSdxLP9) | [Práctica `tlb_bench`](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_11/simulacion) |
+| **7** | Reduciendo el tamaño de las tablas (Multinivel) | [Pendiente *(ver recursos)*](./content/modulo-2-memoria/06-tablas-paginas-multinivel.md) | [Slides 09](https://docs.google.com/presentation/d/1mz9gO35sxazxodTrpplOFdi2vmJ-FalTzfDyMeNdn1Y/edit#slide=id.p) | [Cap. 20](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-smalltables.pdf) | [Lista 10](https://www.youtube.com/playlist?list=PLlTZ99qnw3zL4G_QZH9vVb_3UzZyoQZDU) | — |
+| **8** | Más allá de la memoria física: mecanismos | [Swapping: mecanismos](./content/modulo-2-memoria/07-swapping-mecanismos.md) | [Slides 10](https://docs.google.com/presentation/d/1GNxZJYs9wEDjA0gRdkH5GI07cd4_kPweQho4BJ9-YIc/edit#slide=id.p) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_12/SO_apuntes_clase_12_annotated.pdf) | [Cap. 21](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys.pdf) | [Lista 11](https://www.youtube.com/playlist?list=PLlTZ99qnw3zLKxI5vy8JuSZRHn9pR8G8P) | [`mem.c` + `vmstat`](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_12/simulador) |
+| **8** | Más allá de la memoria física: políticas | [Swapping: políticas](./content/modulo-2-memoria/08-swapping-politicas.md) | [Slides 11](https://docs.google.com/presentation/d/1I2GsKHMHNeamGptOyIzIbTSgC7n6M8DYK0uhzIEbLuE/edit#slide=id.p) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_13/SO_apuntes_clase_13_annotated.pdf) | [Cap. 22](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-beyondphys-policy.pdf) · [Cap. 24](https://pages.cs.wisc.edu/~remzi/OSTEP/vm-dialogue.pdf) | [Lista 12](https://www.youtube.com/playlist?list=PLlTZ99qnw3zLTv0gby0YT3_F1JuRjBM_x) | [`paging-policy.py`](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_13/simulador) |
 
-  <tr>
-    <td rowspan="2">7</td>
-    <td>11</td>
-    <td> Concurrencia e Hilos </td>
-    <td>[12]</td>
-    <td>[[25]](https://pages.cs.wisc.edu/~remzi/OSTEP/dialogue-concurrency.pdf) [[26]](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf) [[27]](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-api.pdf)</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>12</td>
-    <td> Locks </td>
-    <td>[13]</td>
-    <td>[[28]](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf)</td>
-    <td></td>
-  </tr>
+---
 
-  <tr>
-    <td rowspan="2">8</td>
-    <td>13</td>
-    <td> Estructuras concurrentes basadas en Lock </td>
-    <td>[14]</td>
-    <td>[[29]](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks-usage.pdf)</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>14</td>
-    <td> Variables de condición </td>
-    <td>[15]</td>
-    <td>[[30]](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf)</td>
-    <td></td>
-  </tr>
+## Módulo 3 — Concurrencia (Semanas 9–12)
 
-  <tr>
-    <td rowspan="2">9</td>
-    <td>15</td>
-    <td> Semáforos </td>
-    <td>[16]</td>
-    <td>[[31]](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf)</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>16</td>
-    <td> Problemas de Concurrencia </td>
-    <td>[17]</td>
-    <td>[[32]](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf) [[34]](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-dialogue.pdf)</td>
-    <td></td>
-  </tr>
+| Semana | Tema | Notas de clase | Diapositivas y manuscrito | Texto guía (OSTEP) | Videos | Práctica / Código |
+| :---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| **9** | Concurrencia, hilos y API POSIX (`pthreads`) | [Hilos y API POSIX](./content/modulo-3-concurrencia/01-hilos-api-posix.md) | [Slides 12](https://docs.google.com/presentation/d/129M_fpGZWgHyCthXFAKBpJ6azSWukq9w4QVpy9kB2-U/edit#slide=id.p) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_14/SO_apuntes_clase_14_annotated.pdf) | [Cap. 25](https://pages.cs.wisc.edu/~remzi/OSTEP/dialogue-concurrency.pdf) · [Cap. 26](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-intro.pdf) · [Cap. 27](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-api.pdf) | [Lista 13](https://www.youtube.com/playlist?list=PLlTZ99qnw3zLg6YP6nqKkKduMZfWrJN1o) | [Ejemplos](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_14/ejemplos) · [`x86.py`](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_14/simulacion) |
+| **10** | Locks | [Locks](./content/modulo-3-concurrencia/02-locks.md) | [Slides 13](https://docs.google.com/presentation/d/1H1ZU-b_0DvwgNO8XeUzqAAq98M6BupGSLpDoCvMiFls/edit#slide=id.p) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_15/SO_apuntes_clase_15_annotated.pdf) | [Cap. 28](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks.pdf) | [Lista 14](https://www.youtube.com/playlist?list=PLlTZ99qnw3zK0ulqmazBNmpQvTeW2_L_p) | [Ejemplos](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_15/ejemplos) |
+| **10** | Estructuras concurrentes basadas en locks | [Estructuras con locks](./content/modulo-3-concurrencia/03-estructuras-datos-locks.md) | [Slides 14](https://docs.google.com/presentation/d/1ihR6mCKtJHko3qXcTvCmVx4umy0owtGcl1Mvj7W-cBs/edit#slide=id.p) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_16/SO_apuntes_clase_16_annotated.pdf) | [Cap. 29](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-locks-usage.pdf) | [Lista 15](https://www.youtube.com/playlist?list=PLlTZ99qnw3zLn37QZ4AYezHSjpMxp7lci) | [Notebooks](./content/modulo-3-concurrencia/experimentos-contadores/01-contador-sin-locks.md) · [Código](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_16/ejemplos) |
+| **11** | Variables de condición | [Variables de condición](./content/modulo-3-concurrencia/04-variables-condicion.md) | [Slides 15](https://docs.google.com/presentation/d/1cjTIQaggdpic5Glf69ATlHmuaRTP2GqNk9vM6PYKVcE/edit#slide=id.p) · [PDF](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_17/SO_apuntes_clase_17_annotated.pdf) | [Cap. 30](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-cv.pdf) | [Lista 16](https://www.youtube.com/playlist?list=PLlTZ99qnw3zIOigZ-JTwX-9qGI-BI8BR9) | [Ejemplos](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_17/ejemplos) |
+| **11–12** | Semáforos y problemas clásicos | [Semáforos](./content/modulo-3-concurrencia/05-semaforos.md) | [Slides 16](https://docs.google.com/presentation/d/1Vwoo_bZgfA-PTYtScMdYvCEGVDPSzv-8jhbSPOzPg4U/edit#slide=id.p) · [PDF 1](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_18/SO_apuntes_clase_18_parte1_annotated.pdf) · [PDF 2](https://github.com/udea-so/apuntes_2026-2_SO-virtual/blob/main/clase_18/SO_apuntes_clase_18_parte2_annotated.pdf) | [Cap. 31](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-sema.pdf) | [Lista 17](https://www.youtube.com/playlist?list=PLlTZ99qnw3zI3hhEjgrCCwtydve2I3cnG) | [Ejemplos](https://github.com/udea-so/apuntes_2026-2_SO-virtual/tree/main/clase_18/ejemplos) |
+| **12** | Problemas comunes de concurrencia | [Pendiente *(ver recursos)*](./content/modulo-3-concurrencia/06-problemas-concurrencia.md) | [Slides 17](https://docs.google.com/presentation/d/11THl6IdcnMKTr7Z7p10qOPBusgosATZrRSXAkPt-IFQ/edit#slide=id.p) | [Cap. 32](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf) · [Cap. 34](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-dialogue.pdf) | [Lista 18](https://www.youtube.com/playlist?list=PLlTZ99qnw3zI9gQ4H6mnop3-0BTxo1UDm) | — |
 
-  <tr>
-    <td rowspan="2">9</td>
-    <td>17</td>
-    <td> Dispositivos de Entrada / Salida </td>
-    <td>[18]</td>
-    <td>[[35]](https://pages.cs.wisc.edu/~remzi/OSTEP/dialogue-persistence.pdf) [[36]](https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf)</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>18</td>
-    <td> Discos Duros </td>
-    <td>[19]</td>
-    <td>[[37]](https://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf)</td>
-    <td></td>
-  </tr>
+---
 
-  <tr>
-    <td rowspan="2">9</td>
-    <td>19</td>
-    <td> RAIDs </td>
-    <td>[20]</td>
-    <td>[[38]](https://pages.cs.wisc.edu/~remzi/OSTEP/file-raid.pdf)</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>20</td>
-    <td> Archivos y Directorios </td>
-    <td>[21]</td>
-    <td>[[39]](https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf)</td>
-    <td></td>
-  </tr>
+## Módulo 4 — Persistencia (Semanas 13–16)
 
-  <tr>
-    <td rowspan="2">10</td>
-    <td>21</td>
-    <td> Implementación de sistemas de archivos </td>
-    <td>[22]</td>
-    <td>[[40]](https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf)</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>22</td>
-    <td> Fast File System (FFS) </td>
-    <td>[23]</td>
-    <td>[[41]](https://pages.cs.wisc.edu/~remzi/OSTEP/file-ffs.pdf)</td>
-    <td></td>
-  </tr>
+:::note[Notas de clase pendientes]
+Todo el Módulo 4 cuenta con diapositivas, videos del curso y capítulos de OSTEP en la página [Módulo 4: Persistencia](./content/modulo-4-persistencia/index.md); las notas de clase complementarias están pendientes de desarrollo.
+:::
 
-</tbody>
-</table>
+| Semana | Tema | Material del módulo | Diapositivas | Texto guía (OSTEP) | Videos |
+| :---: | :--- | :--- | :--- | :--- | :--- |
+| **13** | Dispositivos de Entrada/Salida | [Módulo 4](./content/modulo-4-persistencia/index.md#dispositivos-de-entradasalida) | [Slides 18](https://docs.google.com/presentation/d/1zudfRJTFdV3hMgPNmjHru1cVIsFcy0ttAIF1j9W0j1s/edit#slide=id.p) | [Cap. 35](https://pages.cs.wisc.edu/~remzi/OSTEP/dialogue-persistence.pdf) · [Cap. 36](https://pages.cs.wisc.edu/~remzi/OSTEP/file-devices.pdf) | [Lista 18](https://www.youtube.com/playlist?list=PLlTZ99qnw3zI9gQ4H6mnop3-0BTxo1UDm) |
+| **13** | Discos Duros (HDD) | [Módulo 4](./content/modulo-4-persistencia/index.md#discos-duros-hdd) | [Slides 19](https://docs.google.com/presentation/d/1LUcOfsuU5c8Ut_tvJUL6GUpGHnThrZWb6HCJSSZReVg/edit#slide=id.p) | [Cap. 37](https://pages.cs.wisc.edu/~remzi/OSTEP/file-disks.pdf) | — |
+| **14** | RAID | [Módulo 4](./content/modulo-4-persistencia/index.md#raid) | [Slides 20](https://docs.google.com/presentation/d/1XHRWav7CM4PDVrZb4OMCQRekzUt7hDgveosbyndf4EI/edit#slide=id.p) | [Cap. 38](https://pages.cs.wisc.edu/~remzi/OSTEP/file-raid.pdf) | [Lista 20](https://www.youtube.com/playlist?list=PLlTZ99qnw3zI89p5Xujpax_9ZvY43s58S) |
+| **14** | Archivos y Directorios | [Módulo 4](./content/modulo-4-persistencia/index.md#archivos-y-directorios) | [Slides 21](https://docs.google.com/presentation/d/1Ni-LW7aql3xfaofI1R-_UjaVtIoGBsyeVIWfo3R9eUY/edit#slide=id.p) | [Cap. 39](https://pages.cs.wisc.edu/~remzi/OSTEP/file-intro.pdf) | [Lista 21](https://www.youtube.com/playlist?list=PLlTZ99qnw3zLyrJCAzMSep6TH0_w5M29K) |
+| **15** | Implementación de sistemas de archivos | [Módulo 4](./content/modulo-4-persistencia/index.md#implementación-de-sistemas-de-archivos) | [Slides 22](https://docs.google.com/presentation/d/1u3c0M7iyrS54IQHBSzfxawJlUkLE4umoizcJYcQcprE/edit#slide=id.p) | [Cap. 40](https://pages.cs.wisc.edu/~remzi/OSTEP/file-implementation.pdf) | [Lista 22](https://www.youtube.com/playlist?list=PLlTZ99qnw3zI9UQJusHqBrfGTpVRfL8qT) |
+| **15** | Fast File System (FFS) | [Módulo 4](./content/modulo-4-persistencia/index.md#fast-file-system-ffs) | [Slides 23](https://docs.google.com/presentation/d/1Mjt5JoVtdynqXU0CpMs6n7h8FeClXMNNW5BnILD8IyA/edit#slide=id.p) | [Cap. 41](https://pages.cs.wisc.edu/~remzi/OSTEP/file-ffs.pdf) | [Lista 23](https://www.youtube.com/playlist?list=PLlTZ99qnw3zLoj96ZGH268RRuh7Wqvdd0) |
+| **16** | Consistencia (`fsck` y *Journaling*) | [Módulo 4](./content/modulo-4-persistencia/index.md#consistencia-fsck-y-journaling) | [Slides 24](https://docs.google.com/presentation/d/19nD1Wu3yTxRl2IknPHl_D7HwJQfhnZ-OND-WV6LBCv8/edit#slide=id.p) | [Cap. 42](https://pages.cs.wisc.edu/~remzi/OSTEP/file-journaling.pdf) | [Parte 1](https://www.youtube.com/playlist?list=PLlTZ99qnw3zJEGflW2K0mA7HtFB_cZ3LZ) · [Parte 2](https://www.youtube.com/playlist?list=PLlTZ99qnw3zJNCRW6pYT-EKDlyJOcCNCA) |
+| **16** | Unidades de Estado Sólido (SSD) | [Módulo 4](./content/modulo-4-persistencia/index.md#unidades-de-estado-sólido-ssd) | [Slides 25](https://docs.google.com/presentation/d/1WfSd4DYaOtfWGB1QSw981bmLoR0JlOqE555s0haYkS4/edit#slide=id.p) | [Cap. 44](https://pages.cs.wisc.edu/~remzi/OSTEP/file-ssd.pdf) · [Cap. 46](https://pages.cs.wisc.edu/~remzi/OSTEP/file-dialogue.pdf) | — |

@@ -1,0 +1,8 @@
+{
+  "label": "Experimentos · Contadores concurrentes",
+  "position": 7,
+  "link": {
+    "type": "generated-index",
+    "description": "Cuadernos experimentales (Jupyter Notebooks convertidos) que analizan condiciones de carrera, escalabilidad del contador preciso, efecto del umbral S en el contador aproximado y false sharing."
+  }
+}

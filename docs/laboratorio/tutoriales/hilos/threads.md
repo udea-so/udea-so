@@ -96,9 +96,9 @@ int pthread_create(
 
 Respecto al caso de los procesos existe una similitud (obviamente sin olvidar los detalles y aspectos conceptuales de fondo) entre las funciones **`pthread_create`** y **`fork`** tal y como se muestra en el siguiente gráfico (tomado de la pagina **POSIX Threads API** ([link](https://www.cs.fsu.edu/~baker/realtime/restricted/notes/pthreads.html))):
 
-<!--
+{/*
 <Image img={require('/img/labs/tutoriales/hilos/threads_tut_fig1.png')} />
--->
+*/}
 
 <p align = 'center'>
 <figure>
