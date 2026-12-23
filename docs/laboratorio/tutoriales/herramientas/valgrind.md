@@ -28,7 +28,7 @@ Como material de consulta adicional se proporciona el siguiente marterial (revis
 1. **Valgrind Quick Reference Guide** [[link]](/pdfs/valgrind/Valgrind_Quick_Reference_Guide.pdf)
 2. **Debugging with GDB and Valgrind** [[link]](/pdfs/valgrind/gdb-valgrind_cheatsheet.pdf)
 3. **Valgrind HOWTO** [[link]](/pdfs/valgrind/Valgrind-HOWTO.pdf)
-4. **Manual Rápido de Valgrind CC31A** de José Miguel Piquer y equipo [[link]](/pdfs/valgrind/valgrind.pdf)
+4. **Manual Rápido de Valgrind CC31A** de José Miguel Piquer y equipo [[link]](/pdfs/valgrind/Valgrind.pdf)
 5. **Valgrind - Tutorial basico de Memcheck** [[link]](/pdfs/valgrind/valgrind_slide.pdf)
 6. **Valgrind** de David Gunter [[link]](/pdfs/valgrind/gunter_valgrind.pdf)
 
